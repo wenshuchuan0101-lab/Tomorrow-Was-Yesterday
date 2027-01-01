@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小金毛 · 动作试镜 | 实习生007</title>
+<style>
+:root{--fg:#233936;--dull:#5c716b;--accent:#90442f;--bg:#f5f4ef;--line:#ccd4cc;--card:#edece6}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:var(--bg);font:15px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif;font-synthesis:none}
+main{max-width:1510px;width:min(95%,max(690px,calc(177.778vh - 458px)));margin:0 auto;padding:22px 0}
+header,.toolbar,nav,footer,.identity,.bits{display:flex;align-items:center;gap:16px}
+header{justify-content:space-between;margin-bottom:14px}
+nav{gap:4px;flex-wrap:wrap;font-weight:500}
+a{color:inherit;text-underline-offset:.25em;text-decoration-color:var(--line)}
+a:hover{color:var(--accent)}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;border-radius:30px;padding:.48em 1em}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button:hover{background:#e4e8e0}
+button[aria-selected=true]{background:var(--fg);color:#fff}
+figure{margin:0;position:relative;background:#a0b4ad;aspect-ratio:16/9;overflow:hidden;border-radius:13px;box-shadow:0 1px 2px #203b3425}
+figure img,video{display:block;width:100%;height:100%;object-fit:contain}
+[hidden]{display:none!important}
+h1{font-weight:640;font-size:26px;letter-spacing:.03em;margin:0}
+.brand{font-weight:600;font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.identity{gap:11px}
+.small{color:var(--dull);font-size:13px}
+.toolbar,footer{justify-content:space-between}
+.toolbar{padding:12px 0;min-height:65px;gap:12px}
+.bits{flex-wrap:wrap;gap:6px}
+.bits button{padding:6px 13px;font-size:14px;border:1px solid var(--line)}
+.bits button.picked{color:var(--accent);border-color:#b7755e}
+.counter{font:14px Consolas,monospace}
+p{margin:0}
+footer{border-top:1px solid var(--line);padding-top:12px}
+footer .bits{gap:16px}
+#copy{flex:1}
+#points.lib button{display:inline-flex;gap:6px;align-items:center;padding:5px 10px;font-size:13px}
+#points.lib button.picked{background:var(--fg);border-color:var(--fg);color:white}
+#points.lib .num{opacity:.66;font-size:12px;font-variant-numeric:tabular-nums}
+#points.lib{gap:5px}
+.counter{white-space:nowrap}
+@media(max-width:980px){#points.lib button{padding:5px 9px;font-size:12px}}
+#watch{background:var(--accent);color:white;font-weight:600}
+@media(min-width:861px) and (max-height:820px){
+main{padding:9px 0;width:min(94%,max(690px,calc(177.778vh - 392px)))}
+header{margin-bottom:8px}
+h1{font-size:22px}
+.toolbar{padding:7px 0;min-height:56px}
+.bits{gap:4px}
+.bits button{padding:5px 10px}
+footer{padding-top:7px}
+}
+@media(max-width:860px){
+main{width:94%;padding:14px 0}
+header,footer,.toolbar{flex-wrap:wrap;gap:9px}
+nav{gap:2px;font-size:13px}
+nav button{padding:.45em .84em}
+h1{font-size:23px}
+.bits button{font-size:12px;padding:5px 9px}
+#copy{min-width:215px}
+}
+#v{cursor:pointer}
+#controls{display:flex;align-items:center;gap:10px;padding-top:8px;color:#334b45}
+#controls button{display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:30px;font-size:14px;padding:0 .3em}
+#controls #rate{font:14px Consolas,monospace;width:49px}
+#controls #play{background:var(--fg);color:white}
+#play .play,#play.active .pause{display:inline}
+#play .pause,#play.active .play{display:none}
+#controls svg{width:17px;height:17px;pointer-events:none}
+#seek{flex:1;min-width:52px;width:100%;margin:0;accent-color:#5d7e74;cursor:pointer}
+#frame{margin-left:4px;color:var(--dull)}
+#screen:fullscreen{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0e1b19;gap:0}
+#screen:fullscreen figure{border-radius:0;width:min(100vw,calc(177.778vh - 90px))}
+#screen:fullscreen #controls{padding:8px 12px;color:white;width:min(100vw,calc(177.778vh - 90px))}
+#screen:fullscreen #frame{color:white}
+#screen:fullscreen button:hover{background:#34504d}
+@media(max-width:560px){#controls{gap:3px}#controls .step{display:none}#frame{font-size:12px}#controls #rate{font-size:13px;width:44px}}
+@media(min-width:861px) and (max-height:820px){#controls{padding-top:6px}#points.lib{gap:3px}#points.lib button{padding:5px 8px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="identity"><div><div class="brand">实习生007　/　第二关</div><h1>金毛幼犬</h1></div></div>
+<nav aria-label="查看角度" role="tablist">
+<button role="tab" aria-selected="true" data-shot="pair">双姿态</button>
+<button role="tab" aria-selected="false" data-shot="studio">动作试镜</button>
+<button role="tab" aria-selected="false" data-shot="desk">跟随距离</button>
+<button role="tab" aria-selected="false" data-shot="tail">尾巴慢镜头</button>
+<button role="tab" aria-selected="false" data-shot="lib">动作库</button>
+</nav>
+</header>
+<section id="screen" aria-label="成片">
+<figure>
+<img src="Render/Miel-Pair.png" alt="同一只金毛幼犬跑动的背影与回眸抬爪的两个姿态">
+<video id="v" preload="metadata" muted playsinline hidden></video>
+</figure>
+<div id="controls" hidden>
+<button id="play" aria-label="播放" title="播放或暂停">
+<svg viewBox="0 0 18 18" fill="currentColor"><path class="play" d="M5.2 2.9L15.1 9 5.2 15.1Z"/><path class="pause" d="M4.2 3H8V15H4.2ZM10.1 3H13.8V15H10.1Z"/></svg></button>
+<button id="before" class="step" title="前一帧" aria-label="前一帧"><svg viewBox="0 0 18 18" fill="currentColor"><path d="M3 3H4.7V15H3ZM14.3 3.5L5.2 9L14.3 14.5Z"/></svg></button>
+<button id="after" class="step" title="后一帧" aria-label="后一帧"><svg viewBox="0 0 18 18" fill="currentColor"><path d="M13.3 3H15V15H13.3ZM3.7 3.5L12.8 9L3.7 14.5Z"/></svg></button>
+<input id="seek" type="range" min="1" max="354" value="1" step="1" aria-label="逐帧查看">
+<span id="frame" class="counter"></span>
+<button id="rate" aria-label="切换速度" title="依次切换常速、半速和四分之一速度">1×</button>
+<button id="expand" aria-label="切换全屏" title="全屏"><svg viewBox="0 0 18 18" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M2.5 7V2.5H7 M11 2.5H15.5V7 M15.5 11V15.5H11 M7 15.5H2.5V11"/></svg></button>
+</div>
+</section>
+<div class="toolbar" id="bar">
+<p id="copy">同一只小狗的两个姿态。看它小跑时耳朵和尾尖的节奏，再看回头等人时抬起的前爪。</p>
+<button id="watch">播放试镜　▶</button>
+<div class="bits" id="points" hidden></div>
+
+</div>
+<footer>
+<div class="small" id="note">Blender Cycles　·　静帧</div>
+<div class="bits small">
+<a id="src" href="Render/Miel-Pair.png" target="_blank">打开原图</a>
+<a href="Miel.blend">Blender 源文件</a>
+<a href="阅读说明.txt" target="_blank">动作与骨架说明</a>
+</div>
+</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),v=$('v'),photo=document.querySelector('img'),tabs=[...document.querySelectorAll('nav button')];
+const shots={
+  pair:['Miel-Pair.png',1,'静帧'],
+  studio:['Miel-Performance.mp4',1,'动作试镜，30 帧 / 秒。左右方向键可逐帧查看'],
+  desk:['Miel-Follow.mp4',1,'按第二关相机参数估算跟随距离，桌面为 Blender 试色布景'],
+  tail:['Miel-Plume.mp4',2,'前 3 秒的半速特写，按半帧间隔重新渲染']
+};
+const clips=[
+  ['小跑',16,true,'斜后方看交替落脚和尾毛回弹'],
+  ['追赶',14,true,'四脚依次着地，耳朵和尾尖稍晚落下'],
+  ['收步',49,false,'从小跑逐渐停稳'],
+  ['等待',96,true,'呼吸、眨眼和轻微的耳朵动作'],
+  ['回望',97,false,'转头看你，换重心，抬起前爪'],
+  ['短叫',12,false,'看抬头、下颌和舌头的配合'],
+  ['起落',52,false,'第 16 帧离地，第 37 帧前爪落在键帽上'],
+  ['腾空',22,false,'单独看离地到前爪触键的 0.7 秒'],
+  ['踩键',129,false,'踩稳后低头嗅闻，再回头招呼你'],
+  ['纸船',96,true,'随船轻晃，四爪贴住甲板']
+];
+let shot='pair',remember=0,ticket=0,actions=[],index=0;
+const digits=(n,m=2)=>String(n).padStart(m,'0');
+shots.lib=['',1,'动作库'];
+const clock=()=>Number.isFinite(v.currentTime)?v.currentTime/shots[shot][1]:0;
+function sync(){
+ if(shot==='pair')return;
+ const frame=Math.max(1,Math.min(+$('seek').max,Math.floor(v.currentTime*30+.001)+1));
+ if(+$('seek').value!==frame)$('seek').value=frame;
+ if(shot==='lib'){
+   const count=clips[index][1],f=Math.min(count,Math.floor(clock()*30+.001)+1);
+   $('frame').textContent=digits(f,3)+' / '+digits(count,3);
+   return;
+ }
+ const n=Math.min(shot==='tail'?90:354,Math.floor(clock()*30+.001)+1);
+ $('frame').textContent='F '+digits(n,3)+(shot==='tail'?(frame%2===0?'.5':'.0'):'');
+ let hot=actions.filter(k=>k[0]<=n).pop();
+ actions.forEach(k=>k[1].classList.toggle('picked',k===hot));
+}
+function go(id,restart=false,clip=index){
+ if(shot===id&&id!=='lib')return;
+ if(shot!=='pair'&&shot!=='lib')remember=clock();
+ const auto=id==='lib'||restart||shot==='pair'||(!v.paused&&!v.ended);
+ const bank=id==='lib';
+ if(bank){
+   index=clip;
+   shots.lib=['Actions/'+digits(clip+1)+'.mp4',1,clips[clip][3]+'　·　'+(clips[clip][2]?'循环':'点同一动作重播')];
+ }
+ const request=++ticket;
+ v.pause();shot=id;let isPic=shot==='pair';
+ const src='Render/'+shots[id][0],factor=shots[id][1];
+ v.loop=bank&&clips[index][2];
+ photo.hidden=!isPic;v.hidden=isPic;
+ $('copy').hidden=$('watch').hidden=!isPic;
+ $('points').hidden=$('controls').hidden=isPic;
+ $('seek').max=bank?clips[index][1]:id==='tail'?180:354;
+ $('seek').value=1;
+ $('play').classList.remove('active');
+ $('src').href=src;$('src').textContent=isPic?'打开原图':'单独看视频';
+ $('note').textContent='Blender Cycles　·　'+shots[id][2]+(isPic?'':'　·　无声');
+ tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.shot===id)));
+ if(isPic)return;
+ if(!bank&&(restart||remember>=11.78||(id==='tail'&&remember>=3.0)))remember=0;
+ $('points').replaceChildren();actions=[];
+ $('points').classList.toggle('lib',bank);
+ if(bank){
+    clips.forEach(([label,n,repeat,desc],i)=>{
+       const b=document.createElement('button');
+       const number=document.createElement('span');number.className='num';number.textContent=digits(i+1);
+       b.append(number,label);b.title=desc;
+       b.classList.toggle('picked',i===index);b.setAttribute('aria-pressed',String(i===index));
+       b.onclick=()=>go('lib',true,i);
+       $('points').append(b);
+    });
+ }else for(const [at,word] of (id==='tail'?[[1,'起步'],[17,'摆向一侧'],[34,'回摆'],[61,'侧面'],[84,'收步']]:[[1,'小跑'],[71,'收步'],[134,'回望'],[197,'蓄力'],[215,'腾空'],[229,'踩键'],[288,'回唤'],[318,'摇尾']])){
+   const b=document.createElement('button');
+   b.textContent=word;b.title='原动作第 '+at+' 帧';
+   b.onclick=()=>{v.pause();v.currentTime=(at-1)*factor/30+.001};
+   $('points').append(b);actions.push([at,b]);
+ }
+ v.onloadedmetadata=()=>{
+   if(ticket!==request)return;
+   v.playbackRate=rates[rate];
+   v.currentTime=bank?0:Math.max(0,Math.min(remember*factor,v.duration-.032));sync();
+   if(auto)v.play().catch(()=>{});
+ };
+ v.src=src; v.load();
+}
+v.addEventListener('timeupdate',sync);v.addEventListener('seeked',sync);
+let raf=0,rate=0;
+const rates=[1,.5,.25];
+function each(){
+ if(v.paused||v.hidden)return;
+ sync();raf=requestAnimationFrame(each);
+}
+function player(){
+ cancelAnimationFrame(raf);$('play').classList.toggle('active',!v.paused);
+ $('play').setAttribute('aria-label',v.paused?'播放':'暂停');
+ sync();if(!v.paused)each();
+}
+v.addEventListener('play',player);v.addEventListener('pause',player);v.addEventListener('ended',player);
+function toggle(){if(v.paused)v.play().catch(()=>{});else v.pause()}
+function seek(f){
+ if(!Number.isFinite(v.duration))return;
+ v.pause();v.currentTime=(Math.max(1,Math.min(+$('seek').max,f))-1+.02)/30;
+ sync();
+}
+function step(d){
+ const total=+$('seek').max;
+ let current=Math.min(total,Math.floor(v.currentTime*30+.001)+1)+d;
+ if(v.loop)current=(current-1+total)%total+1;
+ seek(current);
+}
+$('seek').oninput=()=>seek(+$('seek').value);
+$('before').onclick=()=>step(-1);$('after').onclick=()=>step(1);
+$('play').onclick=toggle;v.onclick=toggle;
+$('rate').onclick=()=>{rate=(rate+1)%rates.length;v.playbackRate=rates[rate];$('rate').textContent=rates[rate]+'×'};
+$('expand').onclick=()=>{
+ if(document.fullscreenElement)document.exitFullscreen();
+ else if($('screen').requestFullscreen)$('screen').requestFullscreen().catch(()=>{});
+ else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+};
+$('watch').onclick=()=>go('studio',true);
+tabs.forEach(t=>t.onclick=()=>go(t.dataset.shot));
+window.addEventListener('keydown',e=>{
+ if(shot==='pair'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+   e.preventDefault();step(e.key==='ArrowRight'?1:-1);
+ }else if(e.key===' '&&!/^(BUTTON|INPUT|A)$/.test(e.target.tagName)){
+   e.preventDefault();toggle();
+ }
+});
+</script>
+</body>
+</html>

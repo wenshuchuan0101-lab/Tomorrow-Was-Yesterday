@@ -1,0 +1,9 @@
+{
+  "blend": "Miel-Light.blend",
+  "frames": 262,
+  "fibres_per_frame": 296113,
+  "total_tests": 77581606,
+  "max_distance_to_surface_mm": 1.0401540994644165,
+  "samples_over_1p1_mm": 0,
+  "note": "Distance to original triangle using barycentric weights. Hair roots are intentionally inset by ~1.04 mm. Full density. Entire integer-frame timeline."
+}

@@ -1,0 +1,4 @@
+scipy==1.18.1
+scikit-image==0.26.0
+lazy_loader==0.6
+packaging==26.4

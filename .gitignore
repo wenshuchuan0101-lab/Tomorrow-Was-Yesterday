@@ -82,3 +82,14 @@ DerivedDataCache/*
 **/.vs/
 *.log
 *.tmp
+**/node_modules/
+**/__pycache__/
+*.pyc
+*.blend[0-9]*
+/Web/.cache/
+/Web/test-output/
+/Web/out/
+*.local.env
+.env
+.env.*
+!*.env.example

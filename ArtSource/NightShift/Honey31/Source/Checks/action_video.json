@@ -1,0 +1,112 @@
+{
+  "01": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "0.533333",
+    "height": 810,
+    "nb_frames": "16",
+    "nb_read_frames": "16",
+    "r_frame_rate": "30/1",
+    "ssim": 0.9949,
+    "width": 1440
+  },
+  "02": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "0.466667",
+    "height": 810,
+    "nb_frames": "14",
+    "nb_read_frames": "14",
+    "r_frame_rate": "30/1",
+    "ssim": 0.994324,
+    "width": 1440
+  },
+  "03": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "1.633333",
+    "height": 810,
+    "nb_frames": "49",
+    "nb_read_frames": "49",
+    "r_frame_rate": "30/1",
+    "ssim": 0.99451,
+    "width": 1440
+  },
+  "04": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "3.200000",
+    "height": 810,
+    "nb_frames": "96",
+    "nb_read_frames": "96",
+    "r_frame_rate": "30/1",
+    "ssim": 0.995222,
+    "width": 1440
+  },
+  "05": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "3.233333",
+    "height": 810,
+    "nb_frames": "97",
+    "nb_read_frames": "97",
+    "r_frame_rate": "30/1",
+    "ssim": 0.994379,
+    "width": 1440
+  },
+  "06": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "0.400000",
+    "height": 810,
+    "nb_frames": "12",
+    "nb_read_frames": "12",
+    "r_frame_rate": "30/1",
+    "ssim": 0.992637,
+    "width": 1440
+  },
+  "07": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "1.733333",
+    "height": 810,
+    "nb_frames": "52",
+    "nb_read_frames": "52",
+    "r_frame_rate": "30/1",
+    "ssim": 0.995512,
+    "width": 1440
+  },
+  "08": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "0.733333",
+    "height": 810,
+    "nb_frames": "22",
+    "nb_read_frames": "22",
+    "r_frame_rate": "30/1",
+    "ssim": 0.995379,
+    "width": 1440
+  },
+  "09": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "4.300000",
+    "height": 810,
+    "nb_frames": "129",
+    "nb_read_frames": "129",
+    "r_frame_rate": "30/1",
+    "ssim": 0.994485,
+    "width": 1440
+  },
+  "10": {
+    "codec_name": "h264",
+    "color_space": "bt709",
+    "duration": "3.200000",
+    "height": 810,
+    "nb_frames": "96",
+    "nb_read_frames": "96",
+    "r_frame_rate": "30/1",
+    "ssim": 0.993401,
+    "width": 1440
+  }
+}

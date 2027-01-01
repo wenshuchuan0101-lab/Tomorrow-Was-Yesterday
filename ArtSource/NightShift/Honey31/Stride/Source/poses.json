@@ -1,0 +1,1042 @@
+{
+ "Pose  A   |   奔跑的背影": {
+  "pose.bones[\"Pelvis\"].location": [
+   0.0,
+   -1.9254162907600403e-05,
+   0.0015998634044080973
+  ],
+  "pose.bones[\"Pelvis\"].rotation_quaternion": [
+   0.9999192357063293,
+   -0.012711717747151852,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Spine\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Spine\"].rotation_quaternion": [
+   0.9999985098838806,
+   -0.0017334568547084928,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Chest\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Chest\"].rotation_quaternion": [
+   0.9999949336051941,
+   -0.0031780018471181393,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Neck\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Neck\"].rotation_quaternion": [
+   0.9954954385757446,
+   -0.0005307640531100333,
+   0.00034775352105498314,
+   -0.09480730444192886
+  ],
+  "pose.bones[\"Collar\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Collar\"].rotation_quaternion": [
+   0.9996134042739868,
+   -9.997926827054471e-05,
+   0.0006985108484514058,
+   0.02779570408165455
+  ],
+  "pose.bones[\"Head\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Head\"].rotation_quaternion": [
+   0.9998989105224609,
+   -0.014185192994773388,
+   0.00014994115917943418,
+   0.0009481490124017
+  ],
+  "pose.bones[\"Head\"][\"Blink.L\"]": [
+   0.0
+  ],
+  "pose.bones[\"Head\"][\"Blink.R\"]": [
+   0.0
+  ],
+  "pose.bones[\"Jaw\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Jaw\"].rotation_quaternion": [
+   0.9961947202682495,
+   -0.08715574443340302,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tongue\"].location": [
+   0.0,
+   -0.0058847591280937195,
+   8.24369490146637e-05
+  ],
+  "pose.bones[\"Tongue\"].rotation_quaternion": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Iris.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Iris.L\"].rotation_quaternion": [
+   0.9995574355125427,
+   0.026174336671829224,
+   -0.00037005660124123096,
+   -0.014131850562989712
+  ],
+  "pose.bones[\"Ear1.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear1.L\"].rotation_quaternion": [
+   0.9974136352539062,
+   0.06706938147544861,
+   0.01231370773166418,
+   0.02271910384297371
+  ],
+  "pose.bones[\"Ear2.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear2.L\"].rotation_quaternion": [
+   0.9954026341438293,
+   -0.08693160116672516,
+   0.006247238721698523,
+   -0.03971880301833153
+  ],
+  "pose.bones[\"Ear3.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear3.L\"].rotation_quaternion": [
+   0.9993698000907898,
+   0.01041274145245552,
+   0.0015301788225769997,
+   -0.03390102460980415
+  ],
+  "pose.bones[\"Iris.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Iris.R\"].rotation_quaternion": [
+   0.9995574355125427,
+   0.02617434225976467,
+   0.00037005709600634873,
+   0.014131852425634861
+  ],
+  "pose.bones[\"Ear1.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear1.R\"].rotation_quaternion": [
+   0.997391939163208,
+   0.06729152053594589,
+   -0.019325219094753265,
+   -0.017543163150548935
+  ],
+  "pose.bones[\"Ear2.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear2.R\"].rotation_quaternion": [
+   0.995306134223938,
+   0.08883997797966003,
+   -0.013804099522531033,
+   -0.03581441193819046
+  ],
+  "pose.bones[\"Ear3.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear3.R\"].rotation_quaternion": [
+   0.9993857145309448,
+   -0.009337009862065315,
+   -0.01002406980842352,
+   -0.03225843235850334
+  ],
+  "pose.bones[\"ForeScapula.L\"].location": [
+   0.0001271553337574005,
+   -0.0005650657694786787,
+   5.218200385570526e-05
+  ],
+  "pose.bones[\"ForeScapula.L\"].rotation_quaternion": [
+   0.9928750395774841,
+   -0.044642943888902664,
+   -0.005284243728965521,
+   0.11035537719726562
+  ],
+  "pose.bones[\"ForeUpper.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeUpper.L\"].rotation_quaternion": [
+   0.9441812634468079,
+   -0.06663578003644943,
+   0.08370406925678253,
+   -0.3115687072277069
+  ],
+  "pose.bones[\"ForeArm.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeArm.L\"].rotation_quaternion": [
+   0.8356226086616516,
+   0.021561898291110992,
+   -0.06848359107971191,
+   0.5445916056632996
+  ],
+  "pose.bones[\"ForePaw.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForePaw.L\"].rotation_quaternion": [
+   0.735357403755188,
+   -0.6771623492240906,
+   0.026116421446204185,
+   0.004319573286920786
+  ],
+  "pose.bones[\"ForeToe.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeToe.L\"].rotation_quaternion": [
+   0.9969173669815063,
+   -0.07839573919773102,
+   0.0031339593697339296,
+   0.0003394201921764761
+  ],
+  "pose.bones[\"ForeScapula.R\"].location": [
+   -0.0023535937070846558,
+   0.02885790728032589,
+   0.0072488002479076385
+  ],
+  "pose.bones[\"ForeScapula.R\"].rotation_quaternion": [
+   0.991670548915863,
+   0.12229431420564651,
+   0.0038579371757805347,
+   0.0402340292930603
+  ],
+  "pose.bones[\"ForeUpper.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeUpper.R\"].rotation_quaternion": [
+   0.9789537787437439,
+   -0.01136608887463808,
+   0.008154032751917839,
+   -0.20360220968723297
+  ],
+  "pose.bones[\"ForeArm.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeArm.R\"].rotation_quaternion": [
+   0.7663360834121704,
+   -0.08107185363769531,
+   0.004417107440531254,
+   0.6372887492179871
+  ],
+  "pose.bones[\"ForePaw.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForePaw.R\"].rotation_quaternion": [
+   0.7465031147003174,
+   -0.6560845375061035,
+   -0.023778485134243965,
+   -0.10826253890991211
+  ],
+  "pose.bones[\"ForeToe.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeToe.R\"].rotation_quaternion": [
+   0.9990783929824829,
+   -0.04288727045059204,
+   -0.00171446125023067,
+   -0.000185684475582093
+  ],
+  "pose.bones[\"HindUpper.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.L\"].rotation_quaternion": [
+   0.9928604364395142,
+   -0.02737421914935112,
+   -0.0005521784187294543,
+   0.11609729379415512
+  ],
+  "pose.bones[\"HindShin.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindShin.L\"].rotation_quaternion": [
+   0.9985173344612122,
+   0.016912173479795456,
+   0.024703066796064377,
+   0.0454646497964859
+  ],
+  "pose.bones[\"HindHock.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindHock.L\"].rotation_quaternion": [
+   0.9972307682037354,
+   -0.018790727481245995,
+   0.024277571588754654,
+   -0.06773770600557327
+  ],
+  "pose.bones[\"HindPaw.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindPaw.L\"].rotation_quaternion": [
+   0.9998537302017212,
+   -0.017084799706935883,
+   0.0006561213522218168,
+   0.00045296241296455264
+  ],
+  "pose.bones[\"HindToe.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindToe.L\"].rotation_quaternion": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.R\"].rotation_quaternion": [
+   0.9956163167953491,
+   0.06799088418483734,
+   0.0010690357303246856,
+   0.06422016769647598
+  ],
+  "pose.bones[\"HindShin.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindShin.R\"].rotation_quaternion": [
+   0.8526651859283447,
+   0.5117733478546143,
+   -0.065743088722229,
+   -0.08202418684959412
+  ],
+  "pose.bones[\"HindHock.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindHock.R\"].rotation_quaternion": [
+   0.9885266423225403,
+   0.019425541162490845,
+   -0.022156622260808945,
+   0.1481446772813797
+  ],
+  "pose.bones[\"HindPaw.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindPaw.R\"].rotation_quaternion": [
+   0.9523301720619202,
+   -0.3047376871109009,
+   -0.011703108437359333,
+   -0.008079370483756065
+  ],
+  "pose.bones[\"HindToe.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindToe.R\"].rotation_quaternion": [
+   0.9980811476707458,
+   -0.06182624027132988,
+   -0.0033709662966430187,
+   -0.0004296843253541738
+  ],
+  "pose.bones[\"Tail.01\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.01\"].rotation_quaternion": [
+   0.9594519138336182,
+   -0.23659172654151917,
+   0.005250698886811733,
+   0.1531301587820053
+  ],
+  "pose.bones[\"Tail.02\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.02\"].rotation_quaternion": [
+   0.9989172220230103,
+   0.0183095820248127,
+   -0.020622629672288895,
+   0.037468571215867996
+  ],
+  "pose.bones[\"Tail.03\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.03\"].rotation_quaternion": [
+   0.998954176902771,
+   0.019681790843605995,
+   -0.021049555391073227,
+   0.03549785539507866
+  ],
+  "pose.bones[\"Tail.04\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.04\"].rotation_quaternion": [
+   0.9990808963775635,
+   0.021098749712109566,
+   -0.016871009021997452,
+   0.03328042849898338
+  ],
+  "pose.bones[\"Tail.05\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.05\"].rotation_quaternion": [
+   0.9992678761482239,
+   0.022521574050188065,
+   -0.00047679035924375057,
+   0.030924035236239433
+  ],
+  "pose.bones[\"Tail.06\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.06\"].rotation_quaternion": [
+   0.9994654059410095,
+   0.023914657533168793,
+   0.005957150366157293,
+   0.021482747048139572
+  ],
+  "pose.bones[\"Tail.07\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.07\"].rotation_quaternion": [
+   0.9996105432510376,
+   0.02523905411362648,
+   0.008619645610451698,
+   0.00821902509778738
+  ],
+  "pose.bones[\"Tail.08\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.08\"].rotation_quaternion": [
+   0.9996370077133179,
+   0.026444485411047935,
+   0.003119406523182988,
+   -0.004103409592062235
+  ],
+  "pose.bones[\"Tail.09\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.09\"].rotation_quaternion": [
+   0.9994878172874451,
+   0.027463462203741074,
+   -0.007413225248456001,
+   -0.014659848995506763
+  ],
+  "pose.bones[\"Tail.10\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.10\"].rotation_quaternion": [
+   0.9991270899772644,
+   0.028209712356328964,
+   -0.022782187908887863,
+   -0.020741833373904228
+  ],
+  "pose.bones[\"Tail.10\"][\"Drift\"]": [
+   0.25
+  ],
+  "pose.bones[\"Tail.10\"][\"Rise\"]": [
+   -0.14
+  ]
+ },
+ "Pose  B   |   回望与抬爪": {
+  "pose.bones[\"Pelvis\"].location": [
+   0.016500001773238182,
+   -0.009347503073513508,
+   0.0038876584731042385
+  ],
+  "pose.bones[\"Pelvis\"].rotation_quaternion": [
+   0.9999507665634155,
+   0.00252278964035213,
+   0.00959814339876175,
+   0.0001398617896484211
+  ],
+  "pose.bones[\"Spine\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Spine\"].rotation_quaternion": [
+   0.9999787211418152,
+   0.0007640529656782746,
+   0.001228397828526795,
+   -0.006359645631164312
+  ],
+  "pose.bones[\"Chest\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Chest\"].rotation_quaternion": [
+   0.9999817609786987,
+   0.00048282495117746294,
+   0.0008319863700307906,
+   -0.005959647707641125
+  ],
+  "pose.bones[\"Neck\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Neck\"].rotation_quaternion": [
+   0.9559531807899475,
+   -0.23711419105529785,
+   0.17245091497898102,
+   -0.013822575099766254
+  ],
+  "pose.bones[\"Collar\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Collar\"].rotation_quaternion": [
+   0.8382115960121155,
+   -0.14353565871715546,
+   0.5159176588058472,
+   0.10309173166751862
+  ],
+  "pose.bones[\"Head\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Head\"].rotation_quaternion": [
+   0.9706993699073792,
+   0.07709702849388123,
+   -0.06832097470760345,
+   0.21709686517715454
+  ],
+  "pose.bones[\"Head\"][\"Blink.L\"]": [
+   0.0
+  ],
+  "pose.bones[\"Head\"][\"Blink.R\"]": [
+   0.0
+  ],
+  "pose.bones[\"Jaw\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Jaw\"].rotation_quaternion": [
+   0.9899003505706787,
+   -0.14176513254642487,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tongue\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tongue\"].rotation_quaternion": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Iris.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Iris.L\"].rotation_quaternion": [
+   0.997408926486969,
+   0.034481700509786606,
+   0.0021815081126987934,
+   0.06310119479894638
+  ],
+  "pose.bones[\"Ear1.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear1.L\"].rotation_quaternion": [
+   0.9987035393714905,
+   0.04650118201971054,
+   -0.011441715061664581,
+   -0.01726280152797699
+  ],
+  "pose.bones[\"Ear2.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear2.L\"].rotation_quaternion": [
+   0.9977745413780212,
+   -0.06567736715078354,
+   -0.009774510748684406,
+   0.006071961019188166
+  ],
+  "pose.bones[\"Ear3.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear3.L\"].rotation_quaternion": [
+   0.9986947774887085,
+   -0.04004421830177307,
+   0.008938303217291832,
+   -0.030418971553444862
+  ],
+  "pose.bones[\"Iris.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Iris.R\"].rotation_quaternion": [
+   0.9952263832092285,
+   0.03440624475479126,
+   0.0031554570887237787,
+   0.09127330034971237
+  ],
+  "pose.bones[\"Ear1.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear1.R\"].rotation_quaternion": [
+   0.9997604489326477,
+   -0.02187650464475155,
+   0.00027426157612353563,
+   0.0006933225668035448
+  ],
+  "pose.bones[\"Ear2.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear2.R\"].rotation_quaternion": [
+   0.9999501705169678,
+   -0.005024399608373642,
+   0.0014387223636731505,
+   0.00850160513073206
+  ],
+  "pose.bones[\"Ear3.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Ear3.R\"].rotation_quaternion": [
+   0.9990676641464233,
+   -0.030078105628490448,
+   0.007551112212240696,
+   -0.03003574162721634
+  ],
+  "pose.bones[\"ForeScapula.L\"].location": [
+   -0.0039225006476044655,
+   0.06171124801039696,
+   0.025510171428322792
+  ],
+  "pose.bones[\"ForeScapula.L\"].rotation_quaternion": [
+   0.9803240895271301,
+   0.19493970274925232,
+   -0.015662651509046555,
+   0.026794034987688065
+  ],
+  "pose.bones[\"ForeUpper.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeUpper.L\"].rotation_quaternion": [
+   0.9871823191642761,
+   -0.012940628454089165,
+   0.06578464061021805,
+   -0.14483074843883514
+  ],
+  "pose.bones[\"ForeArm.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeArm.L\"].rotation_quaternion": [
+   0.7348054051399231,
+   0.01913943886756897,
+   -0.10594171285629272,
+   0.6696798801422119
+  ],
+  "pose.bones[\"ForePaw.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForePaw.L\"].rotation_quaternion": [
+   0.2743103504180908,
+   -0.960594654083252,
+   0.027544459328055382,
+   0.035398997366428375
+  ],
+  "pose.bones[\"ForeToe.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeToe.L\"].rotation_quaternion": [
+   0.9962703585624695,
+   -0.08621671050786972,
+   0.0034466118086129427,
+   0.00037328232428990304
+  ],
+  "pose.bones[\"ForeScapula.R\"].location": [
+   -0.0005374308675527573,
+   0.007045906037092209,
+   0.0004474632441997528
+  ],
+  "pose.bones[\"ForeScapula.R\"].rotation_quaternion": [
+   0.9986234307289124,
+   0.032296519726514816,
+   -0.01751151867210865,
+   0.03743751719594002
+  ],
+  "pose.bones[\"ForeUpper.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeUpper.R\"].rotation_quaternion": [
+   0.9993324279785156,
+   0.014643984846770763,
+   0.02711106464266777,
+   0.01962880603969097
+  ],
+  "pose.bones[\"ForeArm.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeArm.R\"].rotation_quaternion": [
+   0.9988844990730286,
+   -0.031191688030958176,
+   0.002541362540796399,
+   -0.03536194935441017
+  ],
+  "pose.bones[\"ForePaw.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForePaw.R\"].rotation_quaternion": [
+   0.9992006421089172,
+   -0.025562776252627373,
+   -0.008463664911687374,
+   -0.029547734186053276
+  ],
+  "pose.bones[\"ForeToe.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"ForeToe.R\"].rotation_quaternion": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.L\"].rotation_quaternion": [
+   0.9951973557472229,
+   -0.06448635458946228,
+   -0.004670202266424894,
+   0.07349883019924164
+  ],
+  "pose.bones[\"HindShin.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindShin.L\"].rotation_quaternion": [
+   0.9973984956741333,
+   -0.014410067349672318,
+   0.06913602352142334,
+   0.014452120289206505
+  ],
+  "pose.bones[\"HindHock.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindHock.L\"].rotation_quaternion": [
+   0.9968847632408142,
+   0.006523100193589926,
+   -0.01814471185207367,
+   -0.07647917419672012
+  ],
+  "pose.bones[\"HindPaw.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindPaw.L\"].rotation_quaternion": [
+   0.9999532699584961,
+   -0.00966219324618578,
+   0.00037106548552401364,
+   0.000256170256761834
+  ],
+  "pose.bones[\"HindToe.L\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindToe.L\"].rotation_quaternion": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindUpper.R\"].rotation_quaternion": [
+   0.9945107102394104,
+   0.03033626638352871,
+   -0.003497402649372816,
+   -0.10007966309785843
+  ],
+  "pose.bones[\"HindShin.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindShin.R\"].rotation_quaternion": [
+   0.9973967671394348,
+   -0.05663285404443741,
+   -0.020552808418869972,
+   -0.03962450847029686
+  ],
+  "pose.bones[\"HindHock.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindHock.R\"].rotation_quaternion": [
+   0.9983373880386353,
+   0.02067924477159977,
+   -0.029911184683442116,
+   -0.0447227843105793
+  ],
+  "pose.bones[\"HindPaw.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindPaw.R\"].rotation_quaternion": [
+   0.9961820840835571,
+   0.0872054174542427,
+   0.0033490268979221582,
+   0.002312037395313382
+  ],
+  "pose.bones[\"HindToe.R\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"HindToe.R\"].rotation_quaternion": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.01\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.01\"].rotation_quaternion": [
+   0.9963698983192444,
+   -0.009404832497239113,
+   0.02227558195590973,
+   0.08162374794483185
+  ],
+  "pose.bones[\"Tail.02\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.02\"].rotation_quaternion": [
+   0.9999670386314392,
+   0.003937221597880125,
+   0.004059438593685627,
+   -0.005832364782691002
+  ],
+  "pose.bones[\"Tail.03\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.03\"].rotation_quaternion": [
+   0.9999226331710815,
+   0.0023098585661500692,
+   0.005148035939782858,
+   -0.01108668651431799
+  ],
+  "pose.bones[\"Tail.04\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.04\"].rotation_quaternion": [
+   0.999842643737793,
+   0.0006121094338595867,
+   0.00563866226002574,
+   -0.016809312626719475
+  ],
+  "pose.bones[\"Tail.05\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.05\"].rotation_quaternion": [
+   0.9997324347496033,
+   -0.0010660572443157434,
+   -0.0024708753917366266,
+   -0.02297353371977806
+  ],
+  "pose.bones[\"Tail.06\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.06\"].rotation_quaternion": [
+   0.9996050000190735,
+   -0.0026313774287700653,
+   -0.008535586297512054,
+   -0.026647185906767845
+  ],
+  "pose.bones[\"Tail.07\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.07\"].rotation_quaternion": [
+   0.9994789361953735,
+   -0.003989174962043762,
+   -0.018440507352352142,
+   -0.026189785450696945
+  ],
+  "pose.bones[\"Tail.08\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.08\"].rotation_quaternion": [
+   0.9993755221366882,
+   -0.005045406520366669,
+   -0.023954711854457855,
+   -0.02548167295753956
+  ],
+  "pose.bones[\"Tail.09\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.09\"].rotation_quaternion": [
+   0.9993144273757935,
+   -0.005709054414182901,
+   -0.02872823178768158,
+   -0.022645514458417892
+  ],
+  "pose.bones[\"Tail.10\"].location": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pose.bones[\"Tail.10\"].rotation_quaternion": [
+   0.9993093609809875,
+   -0.005895835813134909,
+   -0.032404474914073944,
+   -0.017202673479914665
+  ],
+  "pose.bones[\"Tail.10\"][\"Drift\"]": [
+   0.58
+  ],
+  "pose.bones[\"Tail.10\"][\"Rise\"]": [
+   -0.21
+  ]
+ }
+}

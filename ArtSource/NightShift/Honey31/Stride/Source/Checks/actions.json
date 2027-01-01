@@ -1,0 +1,252 @@
+{
+  "source": "Miel-Stride.blend",
+  "version": "5.2.1 LTS",
+  "units": "metres, except metrics with named units",
+  "actions": {
+    "01  |  Trot   ·   轻快小跑": {
+      "loaded_samples": 17,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        2.749699354171753,
+        24.446645736694336,
+        1.675194501876831
+      ],
+      "loop_seam_error": 0.0,
+      "min_pad_z_mm": -0.0703056507381488,
+      "contact_samples": 22,
+      "max_xy_step_in_stance_mm": 0.00041783080087043345,
+      "paw_speed_compensation": true
+    },
+    "02  |  Bound   ·   追赶": {
+      "loaded_samples": 15,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 2.9802322387695312e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        4.387390613555908,
+        20.816123962402344,
+        24.302440643310547
+      ],
+      "loop_seam_error": 0.0,
+      "min_pad_z_mm": -0.07006496252803027,
+      "contact_samples": 8,
+      "max_xy_step_in_stance_mm": 0.0001201370032504201,
+      "paw_speed_compensation": true
+    },
+    "03  |  Brake   ·   收步": {
+      "loaded_samples": 49,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        5.964601039886475,
+        27.975130081176758,
+        6.010871887207031
+      ],
+      "min_pad_z_mm": -0.0702698487671993,
+      "contact_samples": 66,
+      "max_xy_step_in_stance_mm": 0.00035832569119520485,
+      "paw_speed_compensation": true
+    },
+    "04  |  Wait   ·   等一等": {
+      "loaded_samples": 97,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        4.038679599761963,
+        23.67041778564453,
+        6.047606468200684
+      ],
+      "loop_seam_error": 0.0,
+      "min_pad_z_mm": -0.07115751961513095,
+      "contact_samples": 384,
+      "max_xy_step_in_stance_mm": 0.00143053091596812,
+      "paw_speed_compensation": false
+    },
+    "05  |  Listen   ·   回望抬爪": {
+      "loaded_samples": 97,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        4.056793212890625,
+        28.49533462524414,
+        9.544574737548828
+      ],
+      "min_pad_z_mm": -0.0975583803036334,
+      "contact_samples": 320,
+      "max_xy_step_in_stance_mm": 0.49838510155677795,
+      "paw_speed_compensation": false
+    },
+    "06  |  Yip   ·   短叫": {
+      "loaded_samples": 12,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        2.739393711090088,
+        23.18839454650879,
+        5.235200881958008
+      ],
+      "min_pad_z_mm": -0.07016164233397508,
+      "contact_samples": 44,
+      "max_xy_step_in_stance_mm": 0.00040343363070860505,
+      "paw_speed_compensation": false
+    },
+    "07  |  Pounce   ·   按键起落": {
+      "loaded_samples": 52,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        7.887416839599609,
+        19.470252990722656,
+        16.73223304748535
+      ]
+    },
+    "08  |  Air   ·   越过缺口": {
+      "loaded_samples": 22,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 2.9802322387695312e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        4.905861854553223,
+        11.15713882446289,
+        12.015199661254883
+      ]
+    },
+    "09  |  Ctrl   ·   低头回唤": {
+      "loaded_samples": 129,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 5.960464477539063e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        6.591141223907471,
+        29.77142906188965,
+        10.062837600708008
+      ],
+      "min_pad_z_mm": -0.07088636144336746,
+      "contact_samples": 512,
+      "max_xy_step_in_stance_mm": 0.00161003228276968,
+      "paw_speed_compensation": false
+    },
+    "10  |  Boat   ·   纸船上": {
+      "loaded_samples": 97,
+      "in_place": true,
+      "root_error": 0.0,
+      "max_driver_error": 2.9802322387695312e-08,
+      "tail_tip_sample_xyz_range_cm": [
+        4.230147361755371,
+        20.288415908813477,
+        7.573246955871582
+      ],
+      "loop_seam_error": 0.0,
+      "min_pad_z_mm": -0.07027453241795038,
+      "contact_samples": 384,
+      "max_xy_step_in_stance_mm": 0.001599707524292171,
+      "paw_speed_compensation": false
+    }
+  },
+  "air_overlap_pose_error": 0.0,
+  "all_keys_sampled": 587,
+  "assets": [
+    {
+      "name": "00  |  Miel   ·   试镜",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "01  |  Trot   ·   轻快小跑",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "02  |  Bound   ·   追赶",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "03  |  Brake   ·   收步",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "04  |  Wait   ·   等一等",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "05  |  Listen   ·   回望抬爪",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "06  |  Yip   ·   短叫",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "07  |  Pounce   ·   按键起落",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "08  |  Air   ·   越过缺口",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "09  |  Ctrl   ·   低头回唤",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "10  |  Boat   ·   纸船上",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "Pose  A   |   奔跑的背影",
+      "thumbnail": [
+        255,
+        209
+      ]
+    },
+    {
+      "name": "Pose  B   |   回望与抬爪",
+      "thumbnail": [
+        255,
+        209
+      ]
+    }
+  ],
+  "poses": {
+    "Pose  A   |   奔跑的背影": 5.9604643443123e-10,
+    "Pose  B   |   回望与抬爪": 1.6689300497141346e-08
+  }
+}

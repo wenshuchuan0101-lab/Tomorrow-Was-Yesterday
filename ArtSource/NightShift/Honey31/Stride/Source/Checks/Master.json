@@ -1,0 +1,194 @@
+{
+  "files": [],
+  "version": "5.2.1 LTS",
+  "bones": 47,
+  "groom": {
+    "Silk   ·   Coat": 296113,
+    "Silk   ·   Head": 129196,
+    "Silk   ·   Jaw": 8858,
+    "Silk   ·   Ear.L": 26067,
+    "Silk   ·   Ear.R": 26067,
+    "Silk   ·   Tail": 27446,
+    "Velour   ·   眼周": 12200
+  },
+  "shapes": [
+    "Key",
+    "Key.001",
+    "Key.002",
+    "Key.003",
+    "Key.004",
+    "Key.005",
+    "Key.006",
+    "Key.007",
+    "Key.008",
+    "Key.009",
+    "Key.010",
+    "Key.011",
+    "Key.012",
+    "Key.013"
+  ],
+  "scenes": [
+    "01    |    小金毛    ·    动作试镜",
+    "02    |    跟随距离    ·    桌面试色"
+  ],
+  "render_fps": 30,
+  "total_strands": 525947,
+  "viewport_strands": 77611,
+  "packed_images": [
+    "Miel    /    追逐与回望"
+  ],
+  "full_resolution_check": true,
+  "actions": {
+    "00  |  Miel   ·   试镜": {
+      "duration": 11.766666666666667,
+      "period": 353,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 6.639999866485596
+    },
+    "01  |  Trot   ·   轻快小跑": {
+      "duration": 0.5333333333333333,
+      "period": 16,
+      "cyclic": true,
+      "loop_gap": 0.0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "02  |  Bound   ·   追赶": {
+      "duration": 0.4666666666666667,
+      "period": 14,
+      "cyclic": true,
+      "loop_gap": 0.0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "03  |  Brake   ·   收步": {
+      "duration": 1.6,
+      "period": 48,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "04  |  Wait   ·   等一等": {
+      "duration": 3.2,
+      "period": 96,
+      "cyclic": true,
+      "loop_gap": 0.0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "05  |  Listen   ·   回望抬爪": {
+      "duration": 3.2,
+      "period": 96,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "06  |  Yip   ·   短叫": {
+      "duration": 0.36666666666666664,
+      "period": 11,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "07  |  Pounce   ·   按键起落": {
+      "duration": 1.7,
+      "period": 51,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "08  |  Air   ·   越过缺口": {
+      "duration": 0.7,
+      "period": 21,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "09  |  Ctrl   ·   低头回唤": {
+      "duration": 4.266666666666667,
+      "period": 128,
+      "cyclic": false,
+      "loop_gap": 0,
+      "channels": 341,
+      "travel": 0.0
+    },
+    "10  |  Boat   ·   纸船上": {
+      "duration": 3.2,
+      "period": 96,
+      "cyclic": true,
+      "loop_gap": 0.0,
+      "channels": 341,
+      "travel": 0.0
+    }
+  },
+  "padZ_min_mm": [
+    -0.09755838254932314,
+    -0.07027387619018555,
+    -0.07016224117251113,
+    -0.07009506225585938
+  ],
+  "skin_min_mm": 0.9524598717689514,
+  "toeSlip_max_mm": [
+    0.5526313420075838,
+    0.02703108427147423,
+    0.0009630577940974549,
+    0.08691350689964229
+  ],
+  "toeSlip_max_frame": [
+    109.0,
+    111.0,
+    190.0,
+    111.0
+  ],
+  "feet_still_samples": 946,
+  "contacts_over_1mm": [],
+  "blink_error": 5.960464477539063e-08,
+  "blinks": [
+    56.0,
+    110.0,
+    165.0,
+    166.0,
+    228.0,
+    229.0,
+    267.0,
+    303.0,
+    344.0
+  ],
+  "tail_driver_error": 5.960464477539063e-08,
+  "wag_range_cm": [
+    8.859962224960327,
+    33.86314809322357,
+    13.904857635498047
+  ],
+  "low_margin_frames": [],
+  "high_margin_frames": [],
+  "floor_fur_frame": 174,
+  "minmax_frame": [
+    136.0,
+    6.0
+  ],
+  "extents": [
+    0.2057053374960071,
+    0.06456567193848506,
+    0.910687704746966,
+    0.9156312018847645
+  ],
+  "follow_frame_height_px": [
+    99.54359546995067,
+    152.16887738029754
+  ],
+  "tail_closeup_gate": [
+    0.23063648251875307,
+    0.12138189862237542,
+    0.7859252944398161,
+    0.855214462480979
+  ],
+  "checked_frames": 354
+}
