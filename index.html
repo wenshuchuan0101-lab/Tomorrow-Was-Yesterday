@@ -8,7 +8,8 @@
 <title>实习生007</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'><rect width='72' height='72' rx='18' fill='%23103744'/><path fill='%23ffb33e' d='M5 23L18 16L37 36L64 9L47 55L24 49L18 21Z'/><path fill='%23e96341' d='M47 55L24 49L18 16L37 36L64 9Z'/><path fill='%23fff1c8' d='M24 49L37 36L30 23Z'/></svg>">
 <link rel="preload" as="fetch" type="application/wasm" href="./a/office.6d0f48d7e5e4d9.wasm" crossorigin>
-<link rel="stylesheet" href="./a/game.c9e31adb8bd741.css">
+<link rel="modulepreload" href="./a/game.3a5d14b9737120.js">
+<link rel="stylesheet" href="./a/game.0518a81690b20d.css">
 </head>
 <body>
 <main id="game" tabindex="-1" aria-label="实习生007">
@@ -55,6 +56,46 @@
  </section>
 </main>
 <aside id="tilt" hidden>横屏游玩，能看清整张桌面</aside>
-<script type="module" src="./a/game.46da83ff7978c8.js"></script>
+<script type="module">
+ // A stable Pages URL can return an older cached HTML file during a release.
+ // Check the two entry hashes while the browser preloads the code. Never
+ // interrupt a running game or change the requested chapter.
+ const address=new URL(location.href);
+ const fresh=address.searchParams.has('_edition');
+ if(fresh){
+  address.searchParams.delete('_edition');
+  try{history.replaceState(history.state,'',address)}catch{}
+ }
+ function renew(){
+  const next=new URL(location.href);
+  next.searchParams.set('_edition',Date.now());
+  location.replace(next);
+ }
+ const entry='./a/game.3a5d14b9737120.js',style='./a/game.0518a81690b20d.css';
+ async function changed(){
+  if(fresh||location.protocol!=='https:')return false;
+  const abort=new AbortController();
+  const timeout=setTimeout(()=>abort.abort(),1300);
+  try{
+   const status=await fetch('./version.json?check='+Math.floor(Date.now()/60000),{cache:'no-store',signal:abort.signal});
+   if(!status.ok)return false;
+   const {files,version}=await status.json();
+   return !!(version&&files&&files['index.html']&&(!files[entry.slice(2)]||!files[style.slice(2)]));
+  }catch{return false}finally{clearTimeout(timeout)}
+ }
+ if(await changed())renew();
+ else try{
+  if(!document.querySelector('link[rel="stylesheet"]').sheet)throw Error('stylesheet');
+  await import(entry);
+ }catch(error){
+  if(!fresh)renew();
+  else{
+   document.body.dataset.err='true';
+   document.querySelector('#loadnote').textContent='网页资源加载失败，请检查网络后重新载入。';
+   const button=document.querySelector('[data-do="retry"]');
+   button.hidden=false;button.onclick=renew;
+  }
+ }
+</script>
 </body>
 </html>

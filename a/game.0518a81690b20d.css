@@ -95,6 +95,8 @@ kbd{font:bold 1.21cqw/1.25 "Microsoft Yahei",system-ui;color:#165257;background:
 #touch #recall{right:11.42cqw}
 #touch[data-ch="1"] #press{right:12.7cqw}
 #touch[data-ch="1"] #interact{bottom:7.72cqh}
+/* Leave the first drawing pin, the eraser path and the caption touchable. */
+#touch[data-ch="3"] #joystick{left:26.4cqw;bottom:4.9cqh}
 #tilt{position:fixed;bottom:7vh;color:#f1e7d5c2;font-size:clamp(13px,3.6vw,19px);pointer-events:none}
 @media (pointer:coarse){
  #tools button{width:4.52cqw;height:4.52cqw;padding:.92cqw}
