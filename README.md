@@ -4,7 +4,11 @@
 
 ## 游玩
 
-Windows 版完整解压后启动「实习生007.exe」。选择「开始游戏」进入主线，或打开「章节选择」直接体验任意一章。选章试玩保留主线存档。
+**[在浏览器直接游玩](https://wenshuchuan0101-lab.github.io/Tomorrow-Was-Yesterday/)**　·　[直接进入第二章](https://wenshuchuan0101-lab.github.io/Tomorrow-Was-Yesterday/?chapter=2)　·　[Windows 版下载](https://github.com/wenshuchuan0101-lab/Tomorrow-Was-Yesterday/releases/latest/download/Intern007-Windows-x64.zip)
+
+网页版在「章节回顾」里可任选六章。按 Esc 查看当前操作或暂停。主线与回顾存档分开保存在浏览器中。[网页源码、构建和更新说明](Web/README.md)
+
+Windows 版完整解压后启动「实习生007.exe」。选择「开始游戏」进入主线，或打开「章节回顾」直接体验任意一章。选章试玩保留主线存档。
 
 | 章节 | 场景 |
 | --- | --- |

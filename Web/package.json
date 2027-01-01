@@ -1,0 +1,15 @@
+{
+  "name": "intern007-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/check.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test:browser": "node scripts/smoke.mjs",
+    "test:live": "node scripts/check.mjs --live",
+    "publish:pages": "node scripts/publish.mjs"
+  },
+  "dependencies": { "three": "0.180.0" },
+  "devDependencies": { "esbuild": "0.25.12", "playwright-core": "1.56.1" }
+}

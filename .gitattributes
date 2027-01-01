@@ -11,6 +11,11 @@
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.webp filter=lfs diff=lfs merge=lfs -text
+Web/baked/** -filter -diff -merge -text
+Web/*.md text eol=lf
+Web/game/** text eol=lf
+Web/bridge/** text eol=lf
+Web/scripts/** text eol=lf
 Web/dist/** -filter -diff -merge -text
 Web/dist/*.html -filter diff merge text eol=lf
 Web/dist/*.js -filter diff merge text eol=lf

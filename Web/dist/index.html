@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#172638">
+<meta name="description" content="实习生007。白天是工作，夜里是寻找姐姐的旅程。六个章节，可在浏览器中直接游玩。">
+<title>实习生007</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'><rect width='72' height='72' rx='18' fill='%23103744'/><path fill='%23ffb33e' d='M5 23L18 16L37 36L64 9L47 55L24 49L18 21Z'/><path fill='%23e96341' d='M47 55L24 49L18 16L37 36L64 9Z'/><path fill='%23fff1c8' d='M24 49L37 36L30 23Z'/></svg>">
+<link rel="preload" as="fetch" type="application/wasm" href="./a/office.6d0f48d7e5e4d9.wasm" crossorigin>
+<link rel="stylesheet" href="./a/game.c9e31adb8bd741.css">
+</head>
+<body>
+<main id="game" tabindex="-1" aria-label="实习生007">
+ <canvas id="screen" aria-label="三维游戏画面"></canvas>
+ <canvas id="ink" aria-hidden="true"></canvas>
+ <div id="theatre" hidden></div>
+ <div id="home" hidden>
+  <div class="home-group">
+   <h1>实习生<span>007</span></h1>
+   <nav aria-label="主菜单">
+    <button data-do="new">开始游戏</button>
+    <button data-do="continue">继续游戏</button>
+    <button data-do="select">章节回顾</button>
+    <button data-do="options">设置</button>
+    <button data-do="quit">退出游戏</button>
+   </nav>
+  </div>
+ </div>
+ <div id="touch" hidden>
+  <div id="joystick" aria-label="移动"><i></i></div>
+  <button data-key="32" id="jump" aria-label="跳跃">↑</button>
+  <button data-key="69" id="interact">E</button>
+  <button data-key="74" id="press">J</button>
+  <button data-key="81" id="hint">Q</button>
+  <button data-key="82" id="recall">R</button>
+ </div>
+ <div id="tools" hidden>
+  <button data-do="pause" aria-label="暂停与操作说明" title="暂停  Esc">
+   <svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg>
+  </button>
+  <button data-do="screen" aria-label="全屏" title="全屏  F">
+   <svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
+  </button>
+ </div>
+ <section id="dialog" role="dialog" aria-modal="true" aria-labelledby="headline" hidden></section>
+ <div id="toast" role="status" hidden></div>
+ <section id="loading" aria-live="polite">
+   <svg class="crane" viewBox="0 0 150 94"><path fill="#dc5b38" d="M1 24L27 14 76 68 45 57 26 22Z"/><path fill="#fbc03e" d="M42 55L56 21 90 61 52 75Z"/><path fill="#ed7645" d="M38 60L139 3 91 83 49 77Z"/><path fill="#fad16c" d="M92 30L139 3 97 50Z"/><path fill="#af4740" d="M39 60L91 83 51 79Z"/></svg>
+   <h2 id="loadtitle">实习生007</h2>
+   <div class="track"><i></i></div>
+   <p id="loadnote"></p>
+   <noscript>请打开浏览器的 JavaScript 功能。</noscript>
+   <button data-do="retry" hidden>重新载入</button>
+ </section>
+</main>
+<aside id="tilt" hidden>横屏游玩，能看清整张桌面</aside>
+<script type="module" src="./a/game.46da83ff7978c8.js"></script>
+</body>
+</html>
