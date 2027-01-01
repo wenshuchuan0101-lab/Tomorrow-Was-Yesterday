@@ -2,7 +2,7 @@
 
 [直接游玩](https://wenshuchuan0101-lab.github.io/Tomorrow-Was-Yesterday/)　·　[直接进入第二章](https://wenshuchuan0101-lab.github.io/Tomorrow-Was-Yesterday/?chapter=2)　·　[下载 Windows 版](https://github.com/wenshuchuan0101-lab/Tomorrow-Was-Yesterday/releases/latest/download/Intern007-Windows-x64.zip)
 
-建议使用支持 WebGL 2 和 WebAssembly 的新版桌面浏览器，打开硬件加速。主菜单有完整故事和六章回顾。网址末尾的 `?chapter=1` 到 `?chapter=6` 可以直达各章。浏览器按需加载当前场景。主线和最近一次选章试玩分开自动保存，只在同一设备、同一浏览器、同一站点下有效。清除网站数据会丢失进度。
+建议使用支持 WebGL 2 和 WebAssembly 的新版桌面浏览器，打开硬件加速。主菜单有完整故事和六章回顾。触屏设备建议横屏使用，左侧摇杆移动，右侧 ↑ 跳跃。点击右上角的暂停按钮可以查看本章操作。网址末尾的 `?chapter=1` 到 `?chapter=6` 可以直达各章。浏览器按需加载当前场景。主线和最近一次选章试玩分开自动保存，只在同一设备、同一浏览器、同一站点下有效。清除网站数据会丢失进度。
 
 | 操作 | 按键 |
 | --- | --- |
@@ -40,6 +40,19 @@ npm run preview
 
 预览服务保持运行时，在 Web 目录另开终端执行 `npm run test:browser`。它用独立的无头浏览器测试菜单、序章、六章入口、存档和直达链接。可用 `CHROME` 指定本机 Chromium 或 Edge 可执行文件路径。测试截图写到不提交的 `test-output/`。若只修改浏览器界面，且本机已做过完整构建，可运行 `node scripts/build.mjs --cached`。改动原生代码、角色或素材后使用完整构建。
 
+### 通关和恢复测试
+
+在预览服务运行时，以下命令会打开独立的无头浏览器。不会使用你的日常浏览器存档。
+
+| 命令 | 检查范围 |
+| --- | --- |
+| `npm run test:story` | 用键盘和鼠标从主菜单经过序章、六章和结局，确认通关记录并返回菜单 |
+| `npm run test:story -- --retry --resume` | 让工作区消失、从桌面掉下、手动返回检查点、被监视发现，在 14 处保存并重新进入后继续通关 |
+| `npm run test:story -- --touch` | 用 Chromium 的横屏触控模拟，覆盖摇杆和按键同时操作、屏幕文档点击、图纸拖放和翻页 |
+| `npm run test:recovery` | 在本机模拟文件中途截断和浏览器缓存旧版入口，检查自动重试、手动重连与原网址保留 |
+
+通关测试用发布包的 WebAssembly 生成按键路线，再用浏览器输入事件重放。测试控制渲染时钟，方便在不同速度的机器上重现同样的操作。它不写入人物位置或通关标记，不能用来测量实际游玩时长或设备帧率。设置环境变量 `GAME` 为上方的公开地址，可以对已发布版本执行 `test:browser` 和 `test:story`。网络故障模拟仅允许使用本机预览。
+
 ## 在原链接更新
 
 完成构建和测试后，从 Web 目录执行。先检查待提交的文件，如有相关的 UE 源文件和美术资产改动，逐项加入同一次提交。
@@ -47,12 +60,12 @@ npm run preview
 ```sh
 git add -- .
 git diff --cached --stat
-git commit -m "更新实习生007网页版"
+git commit -m "更新实习生007网页版" -- .
 git push origin main
 npm run publish:pages
 ```
 
-发布命令检查主分支同步状态和成品文件，再把当前提交的 `Web/dist` 添加为发布分支的新版本。它使用 Git 的现有登录凭据。首次启用 GitHub Pages 时，在仓库 Pages 设置中选择 `gh-pages` 分支根目录。网站部署完成后，执行 `npm run test:live` 核验网页及所有资源的 SHA-256。已打开的标签页刷新后可使用新内容。仅上传 UE 文件不会重新构建网页版。
+发布命令检查主分支同步状态和成品文件，再把当前提交的 `Web/dist` 添加为发布分支的新版本。它使用 Git 的现有登录凭据。首次启用 GitHub Pages 时，在仓库 Pages 设置中选择 `gh-pages` 分支根目录。网站部署完成后，执行 `npm run test:live` 核验网页及所有资源的 SHA-256。发布后沿用原网址和选章参数。已打开的标签页可以刷新后使用新内容。如果网页缓存了旧版入口，页面会在启动时检查资源版本。只上传 UE 文件不会重新构建网页版。
 
 ## 重新读取办公室
 

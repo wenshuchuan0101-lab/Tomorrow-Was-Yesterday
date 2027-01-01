@@ -72,10 +72,13 @@ const finish=`
     PigmentLin=powSafe(Pigment,2.2);
    #endif
    #ifdef LIGHT_SHEET
-    vec4 colour=paint();
+    vec4 colour=vec4(0.);
+    paint(colour);
     gl_FragColor=vec4(film(colour.rgb),sat(colour.a));
    #else
-    gl_FragColor=vec4(film(paint()),1.);
+    vec3 colour=vec3(0.);
+    paint(colour);
+    gl_FragColor=vec4(film(colour),1.);
    #endif
  }
 `;
@@ -114,7 +117,11 @@ export class Light {
   if(silk)defines.LIGHT_SHEET=1;
   const paint=key==='Depth'?'':key==='Tandem'?'return Printed*Pigment;':actor?source[key].replace(/\bPigment\b/g,'PigmentLin'):source[key];
   if(key==='Tandem')uniformMap.OfficeInk={value:texture('Tandem')};
-  const frag=shadow?'void main(){gl_FragColor=vec4(1.);}':fragment+(key==='Daybreak'?source.ocean:'')+'\nvec3 PigmentLin;\n'+(silk?'vec4':'vec3')+' paint(){\n'+paint+'\n}\n'+finish;
+  // ANGLE may leave an implicit HLSL return slot undefined on early sky
+  // exits. Keep an initialized accumulator for every route through the node.
+  const body=paint.replace(/\breturn\s+([^;]+);/g,'{shadeOut=($1);return;}');
+  const entry='void paint(inout '+(silk?'vec4':'vec3')+' shadeOut){\n'+body+'\n}\n';
+  const frag=shadow?'void main(){gl_FragColor=vec4(1.);}':fragment+(key==='Daybreak'?source.ocean:'')+'\nvec3 PigmentLin;\n'+entry+finish;
   const material=new T.ShaderMaterial({name:key,defines,uniforms:uniformMap,
    vertexShader:stageVertex,fragmentShader:frag,side:T.DoubleSide,transparent:silk,depthWrite:!silk,
    colorWrite:!shadow,forceSinglePass:true,defaultAttributeValues:{uv:[0,0],surface:[0,1],swatch:[1,1,1]}});

@@ -61,12 +61,13 @@ export class Controls {
   for(const button of this.pad.querySelectorAll('.held'))button.classList.remove('held');
  }
  keyboard(e,down){
-  if(e.isComposing||e.metaKey||e.altKey||e.ctrlKey)return;
   const code=e.code,k=keys[code];
   if(!down){
+   // A modifier pressed after movement started must not swallow its release.
    if(k)this.hold(k,code,false);
    return;
   }
+  if(e.isComposing||e.metaKey||e.altKey||e.ctrlKey)return;
   if(!e.repeat)this.stage.audio.unlock();
   if(this.events.menuKey(e)){e.preventDefault();return}
   if(this.events.blocked())return;

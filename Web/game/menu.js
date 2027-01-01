@@ -113,7 +113,7 @@ export class Menu{
     '<button class="chapter" data-do="chapter'+(j+1)+'"><img src="'+files['chapter'+(j+1)+'.jpg']+'" alt=""><span><b>0'+(j+1)+'</b>'+n+'</span></button>').join('')}
     </div><div class="line"><small>任选一章从头体验，主线存档会单独保留。</small>
      ${rec&&!rec.complete?button('review','继续回顾 · '+names[rec.ch],'muted'):button('back','返回','muted')}
-    </div>`,this.g.ch?'pause':'');
+    </div>`,this.page==='credits'?'credits':this.g.ch?'pause':'');
  }
  confirm(title,hint,action,label,prev=''){
   this.dialog('ask',title,'<p>'+hint+'</p><div class="line">'+button('back','取消','muted')+button(action,label)+'</div>',prev);
@@ -129,7 +129,6 @@ export class Menu{
  }
  act(id){
   const g=this.g;
-  if(id==='retry'){location.reload();return}
   if(g.loading)return;
   if(id.startsWith('chapter')){g.open(+id.at(-1),{replay:true});return}
   switch(id){

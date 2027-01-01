@@ -27,16 +27,34 @@ function settings(){
  }
  return o;
 }
-function fail(error){
- console.error(error);
+function fail(error,retry){
+ const outdated=error.status===404||error.status===410;
+ const again=retry&&!outdated;
+ if(again)console.warn(error);
+ else console.error(error);
  document.body.dataset.err='true';
  $('#loading').hidden=false;
  $('#loadtitle').textContent='暂时无法打开游戏';
  const graphic=/WebGL|graphic|图形|context/i.test(error.message);
  $('#loadnote').textContent=graphic?'请在支持 WebGL 2 的新版浏览器中打开，启用硬件加速后重新载入。':
   !window.DecompressionStream?'请使用新版 Edge、Chrome、Safari 或 Firefox。':'请检查网络后重试。已写入的存档会保留。';
- $('#loading button').hidden=false;
- $('#loading button').onclick=()=>location.reload();
+ if(outdated)$('#loadnote').textContent='网页资源已更新。重新载入后可以继续游玩。';
+ const button=$('#loading button');
+ button.hidden=false;
+ button.textContent=again?'重新连接':'重新载入';
+ button.onclick=e=>{
+  e.stopPropagation();
+  if(again){
+   delete document.body.dataset.err;
+   button.hidden=true;button.onclick=null;
+   $('#loadnote').textContent='';
+   retry();
+  }else{
+   const newer=new URL(location.href);
+   newer.searchParams.set('_edition',Date.now());
+   location.replace(newer);
+  }
+ };
 }
 class Game{
  constructor(){
@@ -142,7 +160,7 @@ class Game{
   this.controls.clear();
   this.menu.close();
   this.ch=c;this.replay=replay;
-  let show;
+  let show,loadingAssets=false;
   try{
    $('#tools').hidden=true;$('#home').hidden=true;
    const loading=$('#loading');
@@ -151,13 +169,17 @@ class Game{
    $('#loadtitle').textContent=names[c];
    const progress=p=>$('.track i').style.transform='scaleX('+(.03+.97*p)+')';
    progress(0);
-   await warmChapter(c,progress);
+   loadingAssets=true;
+   const ticket=this.ticket={};
+   await warmChapter(c,p=>{if(this.ticket===ticket)progress(p)});
+   loadingAssets=false;
    this.stage.start(c,c===8?null:data,leaf);
    if(c===8&&data){
     for(let i=0;i<Math.min(3,data[0]);i++){
      for(let k=0;k<6;k++){this.stage.advance(.1);this.stage.frame(.1,false)}
      this.stage.key(69,1);
     }
+    this.stage.advance(0);
     this.stage.frame(0);
    }
    this.audio.loop(ambience[c]);
@@ -167,8 +189,11 @@ class Game{
    loading.hidden=true;
    if(this.ch)this.store();
    if(__DEV__)window.ready=true;
-  }catch(e){this.failed=true;fail(e)}
-  finally{clearTimeout(show)}
+  }catch(e){
+   if(loadingAssets&&window.DecompressionStream){
+    fail(e,()=>this.open(c,{data,replay,leaf}));
+   }else{this.failed=true;fail(e)}
+  }finally{clearTimeout(show)}
  }
  tick(time){
   if(this.failed)return;

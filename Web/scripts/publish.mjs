@@ -17,10 +17,16 @@ const lookup=key=>remote.split('\n').find(row=>row.endsWith('refs/heads/'+key))?
 check(lookup('main')===head,'main 与远程不一致，请先推送当前 main');
 const tree=git('rev-parse','HEAD:Web/dist');
 const manifest=JSON.parse(readFileSync('Web/dist/version.json','utf8'));
-for(const [file,value] of Object.entries(manifest.files)){
- const disk=git('hash-object','--no-filters','Web/dist/'+file);
- const tracked=git('rev-parse','HEAD:Web/dist/'+file);
- check(disk===tracked,'Git 中的文件与本地发布版不一致 '+file);
+const paths=[...Object.keys(manifest.files),'version.json','.nojekyll'];
+const stored=new Map(git('ls-tree','-r',tree).split('\n').map(row=>{
+ const [stat,path]=row.split('\t');
+ check(stat.startsWith('100644 blob '),'发布目录只能包含普通文件');
+ return [path,stat.split(' ')[2]];
+}));
+check(stored.size===paths.length,'发布目录的 Git 文件数不匹配');
+const hashes=git('hash-object','--no-filters',...paths.map(p=>'Web/dist/'+p)).split('\n');
+for(const [i,file] of paths.entries()){
+ check(hashes[i]&&hashes[i]===stored.get(file),'Git 中的文件与本地发布版不一致 '+file);
 }
 const parent=lookup('gh-pages'),options=[];
 let current=false;

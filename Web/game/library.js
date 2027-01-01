@@ -3,21 +3,38 @@ import * as T from 'three';
 export const files=__GAME_FILES__;
 const bitmaps=new Map(),models=new Map(),rigs=new Map(),sounds=new Map();
 const inFlight=new Map();
-const read=async name=>{
- if(!files[name])throw Error('未找到资源 '+name);
- const r=await fetch(files[name]);
- if(!r.ok)throw Error('资源暂时无法读取 '+name+' · '+r.status);
- return r;
-};
+// Retry the entire download, including a truncated response body. A failed
+// image, archive or streamed module must not poison the shared promise map.
+async function resource(name,consume){
+ const path=files[name];
+ if(!path)throw Error('未找到资源 '+name);
+ const waits=name.endsWith('.mp3')?[14500,27000]:[23000,40000,65000];
+ for(let i=0;i<waits.length;i++){
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),waits[i]);
+  try{
+   const response=await fetch(path,{signal:controller.signal,cache:i?'reload':'default'});
+   if(!response.ok){
+    const error=new Error('资源暂时无法读取 '+name+' · '+response.status);
+    error.status=response.status;
+    throw error;
+   }
+   return await consume(response);
+  }catch(error){
+   controller.abort();
+   if(i+1===waits.length||[401,403,404,410].includes(error.status))throw error;
+  }finally{clearTimeout(timer)}
+  await new Promise(resolve=>setTimeout(resolve,380*(i+1)**2));
+ }
+}
 function once(key,load){
  if(!inFlight.has(key))inFlight.set(key,load().catch(error=>{inFlight.delete(key);throw error;}));
  return inFlight.get(key);
 }
-export const program=()=>once('office.wasm',async()=>{
- const response=await read('office.wasm');
- if(/application\/wasm/.test(response.headers.get('Content-Type')))return WebAssembly.compileStreaming(response);
+export const program=()=>once('office.wasm',()=>resource('office.wasm',async response=>{
+ if(WebAssembly.compileStreaming&&/application\/wasm/.test(response.headers.get('Content-Type')))return WebAssembly.compileStreaming(response);
  return WebAssembly.compile(await response.arrayBuffer());
-});
+}));
 export function texture(key){
  return bitmaps.get(key);
 }
@@ -25,9 +42,12 @@ export function needTexture(key){
  return once('tex'+key,async()=>{
   const name=key+(['Folio','Fetch','OfficeInk','Tandem','NoSignal','Departures'].includes(key)?'.png':'.webp');
   if(!files[name]&&__DEV__)return;
-  const img=new Image();
-  img.src=files[name];
-  await img.decode();
+  const img=await resource(name,async response=>{
+   const image=new Image();
+   const url=URL.createObjectURL(await response.blob());
+   try{image.src=url;await image.decode();return image}
+   finally{URL.revokeObjectURL(url)}
+  });
   const tex=new T.Texture(img);
   tex.name=key;tex.colorSpace=T.SRGBColorSpace;tex.flipY=false;
   tex.anisotropy=['OfficeInk','Folio'].includes(key)?4:2;tex.needsUpdate=true;
@@ -37,8 +57,8 @@ export function needTexture(key){
 }
 export let plan,arrival;
 async function archive(name){
- const response=await read(name+'.bin');
- const data=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ const data=await resource(name+'.bin',response=>
+  new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
  if(name==='arrival'){arrival=new Float32Array(data);return}
  let cursor=4+new DataView(data).getUint32(0,true);
  if(name==='building'){plan=data;return}
@@ -161,7 +181,7 @@ export class AudioDesk{
   const a=this.ctx;
   try{
    const start=performance.now();
-   const sample=await once('audio'+key,async()=>a.decodeAudioData(await (await read(key+'.mp3')).arrayBuffer()));
+   const sample=await once('audio'+key,()=>resource(key+'.mp3',async r=>a.decodeAudioData(await r.arrayBuffer())));
    if((loop&&this.song!==key)||(!loop&&performance.now()-start>2500))return;
    const src=a.createBufferSource(),gain=a.createGain();
    src.buffer=sample;src.loop=loop;src.playbackRate.value=Math.min(2,Math.max(.35,pitch));
